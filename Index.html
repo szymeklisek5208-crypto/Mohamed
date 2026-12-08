@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10130f">
+<title>Mohamed — Od gruzów do legendy</title>
+<style>
+:root{--bg:#10130f;--panel:#191e18;--gold:#e8bd62;--cream:#f6f0df;--muted:#b9b7a9;--line:#343b30}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 10%,#293321 0,transparent 30%),var(--bg);color:var(--cream);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+.wrap{width:min(1120px,92%);margin:auto}.nav{display:flex;justify-content:space-between;align-items:center;padding:24px 0;border-bottom:1px solid var(--line)}.brand{font-weight:900;letter-spacing:2px}.brand span{color:var(--gold)}.nav a{color:var(--muted);text-decoration:none;margin-left:22px;font-size:14px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center;padding:82px 0 90px}.tag{display:inline-block;color:var(--gold);border:1px solid #6f5b32;border-radius:99px;padding:6px 13px;font-size:12px;letter-spacing:1.5px;text-transform:uppercase}
+h1{font-size:clamp(42px,6vw,72px);line-height:1.02;letter-spacing:-2px;margin:22px 0}h1 em{font-style:normal;color:var(--gold)}.lead{color:var(--muted);font-size:18px;max-width:570px}.buttons{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-block;padding:14px 22px;border-radius:8px;text-decoration:none;font-weight:800}.primary{background:var(--gold);color:#17170f}.secondary{border:1px solid var(--line);color:var(--cream)}
+.book-area{display:flex;justify-content:center;perspective:1000px}.book{width:290px;min-height:400px;padding:30px 25px;background:linear-gradient(145deg,#293522,#11170f 70%);border:1px solid #68704a;box-shadow:22px 24px 0 #090b08,0 30px 70px #0009;transform:rotateY(-13deg) rotateZ(2deg);position:relative;display:flex;flex-direction:column;justify-content:space-between}.book:before{content:"";position:absolute;left:12px;top:0;bottom:0;width:2px;background:#a98c4f}.book small{color:var(--gold);letter-spacing:3px}.book h2{font-size:36px;line-height:1.03;margin:25px 0}.book h2 span{color:var(--gold)}.book .scribble{font-size:13px;color:#c9c4af}.book .author{font-weight:bold;letter-spacing:3px;font-size:13px}
+section{padding:70px 0;border-top:1px solid var(--line)}.section-title{font-size:36px;line-height:1.1;margin:0 0 14px}.sub{color:var(--muted);max-width:650px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:24px}.num{color:var(--gold);font-size:13px;letter-spacing:2px}.card h3{margin:10px 0 8px}.card p{color:var(--muted);margin:0}
+.quote{font-size:clamp(24px,3vw,36px);max-width:850px;line-height:1.25}.quote span{color:var(--gold)}
+.cta{background:linear-gradient(120deg,#252f1e,#171d14);border:1px solid #49513a;border-radius:16px;padding:38px;display:flex;justify-content:space-between;align-items:center;gap:25px}.cta h2{font-size:32px;margin:0 0 8px}.cta p{color:var(--muted);margin:0}.fine{font-size:12px;color:#99998e;margin-top:18px}
+footer{padding:30px 0;color:#888b7e;font-size:13px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:55px 0}.book-area{padding:15px 0 25px}.cards{grid-template-columns:1fr}.nav a{margin-left:10px}.cta{display:block}.cta .btn{margin-top:20px}.book{width:260px;min-height:360px}}
+</style>
+</head>
+<body>
+<header class="wrap nav">
+  <div class="brand">MOHAMED<span>.</span></div>
+  <nav><a href="#historia">Historia</a><a href="#ebook">E-book</a><a href="#kontakt">Kontakt</a></nav>
+</header>
+<main>
+<div class="wrap hero" id="ebook">
+  <div>
+    <div class="tag">E-book • historia z przymrużeniem oka</div>
+    <h1>Od gruzów<br>do <em>legendy.</em></h1>
+    <p class="lead">„Jak z gruzów wszedłem do najbogatszego człowieka na świecie” — historia o wielkich ambicjach, absurdalnych pomysłach i drodze na sam szczyt.</p>
+    <div class="buttons"><a class="btn primary" href="#historia">Poznaj tę historię</a><a class="btn secondary" href="#spis">Zobacz, co jest w środku</a></div>
+    <p class="fine">To humorystyczna, fikcyjna opowieść — nie obietnica zarobku ani poradnik gwarantujący sukces.</p>
+  </div>
+  <div class="book-area">
+    <div class="book">
+      <small>MOHAMED PRESENTS</small>
+      <h2>JAK Z GRUZÓW<br>DOJŚĆ NA<br><span>SAM SZCZYT</span></h2>
+      <div class="scribble">Wielka historia. Jeszcze większe ego.</div>
+      <div class="author">MOHAMED</div>
+    </div>
+  </div>
+</div>
+<section id="historia"><div class="wrap">
+  <p class="tag">O czym jest ta książka?</p>
+  <h2 class="section-title">Każda legenda ma swój początek.</h2>
+  <p class="sub">Zaczyna się niewinnie: zero planu, wielkie marzenia i rzeczywistość, która szybko sprowadza na ziemię. A potem? Kreatywność, zwroty akcji i droga, której nikt się nie spodziewał.</p>
+  <div class="cards">
+    <article class="card"><div class="num">01 / START</div><h3>Od zera</h3><p>Pierwsze pomysły, pierwsze wtopy i plan, który od początku wymyka się spod kontroli.</p></article>
+    <article class="card"><div class="num">02 / PLAN</div><h3>Myślenie na bogato</h3><p>Ambicja większa niż budżet. Jak z chaosu zrobić własną legendę?</p></article>
+    <article class="card"><div class="num">03 / FINAŁ</div><h3>Wejście na szczyt</h3><p>Wielki finał tej historii — z humorem, dystansem i konkretną puentą.</p></article>
+  </div>
+</div></section>
+<section id="spis"><div class="wrap">
+  <p class="tag">W środku</p><h2 class="section-title">Co znajdziesz w e-booku?</h2>
+  <div class="cards">
+    <article class="card"><h3>Historia Mohameda</h3><p>Opowieść od skromnych początków do absurdalnie wielkiego finału.</p></article>
+    <article class="card"><h3>Pomysły i lekcje</h3><p>Luźne przemyślenia o kreatywności, wytrwałości i rozsądnym podejściu do pieniędzy.</p></article>
+    <article class="card"><h3>Humor bez spiny</h3><p>Bo czasem najlepszy plan to umieć śmiać się z własnych pomysłów.</p></article>
+  </div>
+</div></section>
+<section id="kontakt"><div class="wrap">
+  <div class="cta"><div><h2>Gotowy na tę historię?</h2><p>E-book jest jeszcze w przygotowaniu. Wkrótce pojawi się tutaj możliwość pobrania.</p></div><a class="btn primary" href="mailto:kontakt@example.com?subject=E-book%20Mohameda">Napisz do autora</a></div>
+  <p class="fine">Uwaga: strona ma charakter promocyjno-rozrywkowy. Nie przedstawia prawdziwych wyników finansowych i nie gwarantuje zarobków.</p>
+</div></section>
+</main>
+<footer class="wrap"><span>© 2026 MOHAMED</span><span>Wielkie marzenia. Zdrowy rozsądek.</span></footer>
+</body></html>
